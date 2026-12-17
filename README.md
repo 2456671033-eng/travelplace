@@ -7,7 +7,8 @@ This is my first internet work. Appreciate it!
 From the project directory, run `python3 -m http.server 8000` and open
 http://localhost:8000 in your browser.
 
-The travel page is available at `/huang.html`; the root page redirects there.
+The travel page is available at `/huang.html`. Its original project layout is
+preserved: `huang.css`, `script.js/script.js`, and both photos under `img/`.
 
 ## Publish with GitHub Pages
 
